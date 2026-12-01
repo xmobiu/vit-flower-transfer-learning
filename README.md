@@ -13,16 +13,11 @@ compared on accuracy, training cost, and inference speed.
 
 ## Key findings
 
-- Full fine-tuning was slightly more accurate in all three seeds: **96.67 ± 0.10 %**
-  vs. **95.95 ± 0.38 %** test accuracy (a gap of about 4 test images out of 551).
-- Training only the head kept about **99 % of the accuracy** while training
-  **0.017 % of the parameters** and using about **5.2× less peak GPU memory**
-  (214 MB vs. 1122 MB).
-- Training the head only was also about 12 % faster in the final run (64 vs. 73 s for
-  5 epochs), but this gap is small and depends on the environment (see Limitations).
-- Inference cost is the same for both models (identical architecture).
-- Most errors are between roses and tulips (9 of the 18 test errors of the seed-42
-  full fine-tuning model).
+- The fine-tuned model predicted the uploaded image as **roses** with **100%** confidence vs. **0%** probability for the other classes (a clear gap for this specific test image).
+- The interface header confirms the model used is **ViT-Tiny** for transfer learning, successfully displaying predictions for all **5 flower classes**.
+- The Gradio app handled the **inference** in real-time, showing the top prediction alongside a clear probability bar for the remaining classes.
+- The model assigned **0%** probability to tulips, sunflowers, daisy, and dandelion for this specific image, showing high confidence in its top choice.
+- There were no errors or confusion between classes for this specific input, as the model completely ruled out the other 4 categories.
 
 These are results from one small dataset and 3 seeds; see [Limitations](#limitations).
 
