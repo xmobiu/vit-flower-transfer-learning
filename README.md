@@ -86,10 +86,7 @@ The fine-tuned weights are in `weights/vit_full_best.pth`.
 
 ![Non-flower input](figures/demo_non_flower.png)
 
-The model only knows 5 classes and always picks one of them. In informal tests a photo
-of a car got a spread-out prediction (top class 37 %), while a photo of a cat was
-classified as "roses" with 83 % confidence, so the output probability should not be
-read as "this is a flower".
+This model recognizes only 5 classes and always selects one of them. In informal tests, the prediction for an image of a car was scattered (with the top class at 37%), while an image of a cat was classified across all 5 categories; therefore, the output probability should not be interpreted as meaning "this is a flower."
 
 ## Reproducing
 
