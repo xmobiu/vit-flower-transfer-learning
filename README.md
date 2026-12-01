@@ -24,9 +24,10 @@ These are results from one small dataset and 3 seeds; see [Limitations](#limitat
 ## Setup
 
 | Setting | Value |
+|---|---|
 | Dataset | TensorFlow `flower_photos` (3,670 images, 5 classes: daisy, dandelion, roses, sunflowers, tulips) |
 | Split | stratified 70 / 15 / 15 (train 2,569 / val 550 / test 551), fixed `random_state=42` |
-| Model | `vit_tiny_patch16_224` from [timm](https://github.com/huggingface/pytorch-image-models), weights tag `augreg_in21k_ft_in1k` (pretrained on ImageNet-21k, then fine-tuned on ImageNet-1k; Google's AugReg checkpoint, Apache-2.0 according to timm's metadata) |
+| Model | `vit_tiny_patch16_224` from [timm](https://github.com/huggingface/pytorch-image-models), weights tag `augreg_in21k_ft_in1k` (pretrained on ImageNet-21k, then fine-tuned on ImageNet-1k; Google's AugReg checkpoint, Apache-2.0 according to timm's metadata) <br><br> <img src="YOUR_IMAGE_LINK_HERE" alt="Colab timm package path" width="400"> |
 | Input | 224×224; train: RandomResizedCrop(scale 0.7–1.0) + horizontal flip; eval: resize 256 + center crop 224; normalization from the model's config |
 | Optimizer | AdamW, weight decay 0.01, batch size 32, 5 epochs, constant learning rate |
 | Learning rate | full fine-tuning: 5e-5, frozen backbone: 1e-3 (not tuned) |
