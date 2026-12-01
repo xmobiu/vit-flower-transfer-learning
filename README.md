@@ -1,6 +1,6 @@
 # Transfer Learning with a Vision Transformer: Full Fine-tuning vs. Frozen Backbone
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/xmobiu/vit-flower-transfer-learning/blob/main/notebooks/vit_flower_transfer_learning.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://colab.research.google.com/github/xmobiu/vit-flower-transfer-learning/blob/main/notebooks/vit_flower_transfer_learning.ipynb](https://colab.research.google.com/drive/1DpTZNqXQn0qpMSObeRP6m6p1vrCR3cxD))
 
 A small, reproducible experiment on flower image classification. A pretrained
 ViT-Tiny is adapted to 5 flower classes in two ways, and the two approaches are
